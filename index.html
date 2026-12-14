@@ -5,10 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Crownline VIP Chauffeurs | Luxury Chauffeur Services Victoria</title>
-
-  <meta name="description" content="Discover premium VIP chauffeur services across Victoria. Luxury airport transfers, executive travel and private chauffeur experiences.">
-  <meta name="keywords" content="VIP chauffeurs Victoria, luxury chauffeur Victoria, airport transfers, executive chauffeur, private chauffeur">
+  <title>Crownline Elite Chauffeurs | Luxury Chauffeur Services Australia</title>
+  <meta name="description" content="Crownline Elite Chauffeurs offers premium private chauffeur experiences, luxury airport transfers, executive transportation and private journeys across Australia.">
   <meta name="theme-color" content="#090909">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,10 +15,10 @@
 
   <style>
     :root {
-      --black: #090909;
+      --black: #080808;
       --dark: #111111;
       --gold: #c8a45d;
-      --light-gold: #e6cf9c;
+      --light-gold: #e8d3a6;
       --white: #ffffff;
       --grey: #aaaaaa;
     }
@@ -47,20 +45,20 @@
       text-decoration: none;
     }
 
+    button, input, select, textarea {
+      font: inherit;
+    }
+
     .container {
       width: min(1180px, 90%);
       margin: auto;
-    }
-
-    .gold {
-      color: var(--gold);
     }
 
     .eyebrow {
       color: var(--gold);
       text-transform: uppercase;
       letter-spacing: 4px;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 600;
     }
 
@@ -71,7 +69,7 @@
     }
 
     h2 {
-      font-size: clamp(38px, 5vw, 58px);
+      font-size: clamp(40px, 5vw, 62px);
       margin: 14px 0 20px;
     }
 
@@ -79,17 +77,22 @@
       color: var(--grey);
     }
 
+    .gold {
+      color: var(--gold);
+    }
+
     .button {
       display: inline-block;
       padding: 15px 27px;
       background: var(--gold);
       color: #090909;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       transition: .3s;
       border: 1px solid var(--gold);
+      cursor: pointer;
     }
 
     .button:hover {
@@ -116,11 +119,12 @@
       left: 0;
       width: 100%;
       z-index: 10;
-      border-bottom: 1px solid rgba(255,255,255,.12);
+      border-bottom: 1px solid rgba(255,255,255,.13);
+      background: rgba(0,0,0,.25);
     }
 
     nav {
-      min-height: 90px;
+      min-height: 92px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -133,28 +137,29 @@
       font-weight: 600;
       letter-spacing: 3px;
       color: var(--gold);
+      line-height: 1.1;
     }
 
     .logo span {
       display: block;
       font-family: 'Montserrat', sans-serif;
-      font-size: 9px;
-      letter-spacing: 5px;
+      font-size: 8px;
+      letter-spacing: 4px;
       text-align: center;
       color: white;
-      margin-top: -5px;
+      margin-top: 5px;
     }
 
     .nav-links {
       display: flex;
-      gap: 30px;
+      gap: 26px;
       align-items: center;
       list-style: none;
     }
 
     .nav-links a {
-      font-size: 10px;
-      letter-spacing: 1.4px;
+      font-size: 9px;
+      letter-spacing: 1.3px;
       text-transform: uppercase;
       color: #eeeeee;
       transition: .3s;
@@ -183,20 +188,21 @@
       align-items: center;
       position: relative;
       background:
-        linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.38)),
-        linear-gradient(0deg, rgba(0,0,0,.6), transparent),
+        linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.35)),
+        linear-gradient(0deg, rgba(0,0,0,.65), transparent),
         url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=85')
         center 58% / cover no-repeat;
     }
 
     .hero-content {
-      padding-top: 80px;
-      max-width: 760px;
+      padding-top: 85px;
+      max-width: 820px;
     }
 
     .hero h1 {
-      font-size: clamp(54px, 8vw, 96px);
-      margin: 23px 0;
+      font-size: clamp(58px, 8vw, 100px);
+      margin: 24px 0;
+      line-height: .98;
     }
 
     .hero h1 span {
@@ -204,9 +210,9 @@
     }
 
     .hero p {
-      max-width: 560px;
-      font-size: 15px;
-      margin-bottom: 34px;
+      max-width: 590px;
+      font-size: 14px;
+      margin-bottom: 35px;
     }
 
     .hero-buttons {
@@ -220,7 +226,7 @@
       bottom: 30px;
       right: 5%;
       color: var(--light-gold);
-      font-size: 10px;
+      font-size: 9px;
       letter-spacing: 3px;
     }
 
@@ -233,9 +239,9 @@
     }
 
     .intro p {
-      max-width: 760px;
+      max-width: 790px;
       margin: auto;
-      font-size: 14px;
+      font-size: 13px;
     }
 
     /* SERVICES */
@@ -256,58 +262,58 @@
     }
 
     .service-card {
-      padding: 38px 30px;
+      padding: 36px 28px;
       background: #121212;
       border: 1px solid rgba(200,164,93,.2);
       transition: .3s;
     }
 
     .service-card:hover {
-      transform: translateY(-7px);
+      transform: translateY(-6px);
       border-color: var(--gold);
     }
 
     .service-number {
       font-family: 'Cormorant Garamond', serif;
       color: var(--gold);
-      font-size: 35px;
+      font-size: 34px;
     }
 
     .service-card h3 {
       font-size: 27px;
-      margin: 17px 0 12px;
+      margin: 16px 0 12px;
     }
 
     .service-card p {
-      font-size: 13px;
+      font-size: 12px;
     }
 
-    /* EXPERIENCE BANNER */
+    /* EXPERIENCE */
 
     .experience {
-      min-height: 490px;
+      min-height: 480px;
       display: flex;
       align-items: center;
       background:
-        linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.82)),
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.84)),
         url('https://images.unsplash.com/photo-1441148345475-03a2e82f9719?auto=format&fit=crop&w=2000&q=85')
         center / cover no-repeat;
       text-align: center;
     }
 
     .experience-content {
-      max-width: 760px;
+      max-width: 780px;
       margin: auto;
       padding: 80px 0;
     }
 
     .experience h2 {
-      font-size: clamp(42px, 6vw, 70px);
+      font-size: clamp(42px, 6vw, 72px);
     }
 
     .experience p {
       margin: 20px auto 30px;
-      max-width: 600px;
+      max-width: 620px;
     }
 
     /* FLEET */
@@ -320,7 +326,7 @@
     .fleet-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
+      gap: 27px;
     }
 
     .fleet-card {
@@ -338,11 +344,11 @@
     }
 
     .fleet-card:hover img {
-      transform: scale(1.04);
+      transform: scale(1.035);
     }
 
     .fleet-info {
-      padding: 27px;
+      padding: 26px;
     }
 
     .fleet-info h3 {
@@ -351,16 +357,16 @@
     }
 
     .fleet-info p {
-      font-size: 13px;
+      font-size: 12px;
     }
 
     .fleet-note {
-      font-size: 11px;
+      font-size: 10px;
       text-align: center;
       margin-top: 28px;
     }
 
-    /* WHY US */
+    /* WHY CROWNLINE */
 
     .why-us {
       padding: 110px 0;
@@ -369,26 +375,26 @@
     .why-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 70px;
+      gap: 65px;
       align-items: center;
     }
 
     .why-image img {
       width: 100%;
-      height: 470px;
+      height: 460px;
       object-fit: cover;
     }
 
     .why-list {
       list-style: none;
-      margin-top: 25px;
+      margin-top: 24px;
     }
 
     .why-list li {
       padding: 13px 0;
       border-bottom: 1px solid #292929;
       color: #dddddd;
-      font-size: 13px;
+      font-size: 12px;
     }
 
     .why-list li::before {
@@ -397,53 +403,184 @@
       margin-right: 13px;
     }
 
-    /* BOOKING */
+    /* AUSTRALIA-WIDE */
 
-    .booking {
+    .coverage {
+      padding: 95px 0;
+      background: #121212;
+      text-align: center;
+    }
+
+    .coverage p {
+      max-width: 730px;
+      margin: 0 auto 25px;
+      font-size: 13px;
+    }
+
+    .coverage-label {
+      display: inline-block;
+      padding: 12px 23px;
+      border: 1px solid rgba(200,164,93,.5);
+      color: var(--light-gold);
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* CONTACT */
+
+    .contact {
       padding: 110px 0;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .contact-details {
+      margin-top: 32px;
+    }
+
+    .contact-item {
+      padding: 17px 0;
+      border-bottom: 1px solid #292929;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 5px;
+    }
+
+    .contact-item a,
+    .contact-item p {
+      font-size: 12px;
+      color: #dddddd;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-item a:hover {
+      color: var(--gold);
+    }
+
+    .contact-form {
+      background: #121212;
+      border: 1px solid rgba(200,164,93,.25);
+      padding: 35px;
+    }
+
+    .contact-form h3 {
+      font-size: 34px;
+      margin-bottom: 7px;
+    }
+
+    .form-intro {
+      font-size: 11px;
+      margin-bottom: 25px;
+    }
+
+    .form-group {
+      margin-bottom: 17px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--light-gold);
+      margin-bottom: 7px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 14px;
+      color: white;
+      background: #090909;
+      border: 1px solid #383838;
+      outline: none;
+      font-size: 12px;
+      border-radius: 0;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group textarea {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-group select option {
+      background: #090909;
+    }
+
+    .form-disclaimer {
+      font-size: 10px;
+      margin: 15px 0;
+    }
+
+    .contact-form button {
+      width: 100%;
+    }
+
+    /* OPENING HOURS */
+
+    .hours {
+      padding: 65px 0;
       background: #111111;
       text-align: center;
     }
 
-    .booking-content {
-      max-width: 760px;
-      margin: auto;
+    .hours h2 {
+      font-size: 42px;
     }
 
-    .booking p {
-      margin: 20px auto 30px;
+    .hours p {
+      font-size: 13px;
     }
 
-    .booking-note {
-      font-size: 11px;
+    .hours-highlight {
       color: var(--gold);
-      margin-top: 20px;
+      font-size: 19px !important;
+      margin-top: 12px;
     }
 
     /* FOOTER */
 
     footer {
       padding: 55px 0 25px;
-      background: #070707;
+      background: #060606;
       border-top: 1px solid rgba(200,164,93,.25);
     }
 
     .footer-grid {
       display: grid;
       grid-template-columns: 2fr 1fr 1fr;
-      gap: 50px;
+      gap: 45px;
       padding-bottom: 40px;
     }
 
     .footer-grid h3 {
       font-size: 25px;
-      margin-bottom: 18px;
+      margin-bottom: 17px;
       color: var(--gold);
     }
 
     .footer-grid p,
     .footer-grid a {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--grey);
       display: block;
       margin-bottom: 9px;
@@ -465,7 +602,7 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 90px;
+        top: 92px;
         left: 0;
         width: 100%;
         background: #090909;
@@ -486,7 +623,8 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
-      .why-grid {
+      .why-grid,
+      .contact-layout {
         grid-template-columns: 1fr;
         gap: 35px;
       }
@@ -508,7 +646,7 @@
       }
 
       .hero-bottom {
-        font-size: 8px;
+        font-size: 7px;
       }
 
       .fleet-card img {
@@ -517,6 +655,10 @@
 
       .why-image img {
         height: 300px;
+      }
+
+      .contact-form {
+        padding: 23px;
       }
     }
   </style>
@@ -528,10 +670,11 @@
   <nav class="container">
     <a href="#home" class="logo">
       CROWNLINE
-      <span>VIP CHAUFFEURS</span>
+      <span>ELITE CHAUFFEURS</span>
     </a>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">☰</button>
 
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">Home</a></li>
@@ -545,51 +688,75 @@
 
 <main>
 
+  <!-- HERO SECTION -->
+
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-content">
-        <div class="eyebrow">Luxury Chauffeur Experiences · Victoria</div>
+
+        <div class="eyebrow">
+          Luxury Private Chauffeur Experiences · Australia
+        </div>
 
         <h1>
-          Arrive in<br>
-          <span>Exceptional</span><br>
-          Style.
+          The Art Of<br>
+          <span>Arriving.</span><br>
+          The Experience Of Luxury.
         </h1>
 
         <p>
-          Experience refined private transportation with Crownline VIP Chauffeurs.
-          Discover luxury journeys, personalised service and premium travel across Victoria.
+          Discover Crownline Elite Chauffeurs.
+          Experience premium private transportation,
+          personalised service and exceptional journeys
+          across Australia.
         </p>
 
         <div class="hero-buttons">
-          <a href="#contact" class="button">Request a Booking</a>
-          <a href="#services" class="button button-outline">Explore Services</a>
+          <a href="#contact" class="button">Request A Booking</a>
+          <a href="#services" class="button button-outline">Explore Our Services</a>
         </div>
+
       </div>
     </div>
 
-    <div class="hero-bottom">CROWNLINE VIP CHAUFFEURS · VICTORIA</div>
-  </section>
-
-  <section class="intro">
-    <div class="container">
-      <div class="eyebrow">The Crownline Difference</div>
-      <h2>More Than Just a Journey.</h2>
-      <p>
-        Every journey deserves attention to detail. Crownline VIP Chauffeurs
-        aims to deliver a premium private travel experience, combining
-        comfort, professionalism and personalised service.
-        From airport journeys to important occasions, travel with confidence and style.
-      </p>
+    <div class="hero-bottom">
+      CROWNLINE ELITE CHAUFFEURS · AUSTRALIA
     </div>
   </section>
 
+  <!-- INTRODUCTION -->
+
+  <section class="intro">
+    <div class="container">
+
+      <div class="eyebrow">The Crownline Difference</div>
+
+      <h2>
+        Beyond Transportation.
+        <span class="gold">Beyond Expectations.</span>
+      </h2>
+
+      <p>
+        Every journey deserves something exceptional.
+        Crownline Elite Chauffeurs brings together luxury,
+        comfort and personalised private transportation.
+        From airport transfers and executive travel to
+        important occasions, discover a more refined way
+        to experience the journey.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+
   <section class="services" id="services">
     <div class="container">
+
       <div class="section-heading">
         <div class="eyebrow">Our Services</div>
         <h2>Travel Without Compromise.</h2>
-        <p>Premium private transportation for life's important journeys.</p>
+        <p>Private transportation designed around your journey.</p>
       </div>
 
       <div class="service-grid">
@@ -597,63 +764,122 @@
         <article class="service-card">
           <div class="service-number">01</div>
           <h3>VIP Airport Transfers</h3>
-          <p>Private airport transportation designed around your travel schedule, comfort and convenience.</p>
+          <p>
+            Premium private airport transportation
+            designed around your travel schedule and requirements.
+          </p>
         </article>
 
         <article class="service-card">
           <div class="service-number">02</div>
           <h3>Corporate Travel</h3>
-          <p>Professional private transport for executives, business visitors and important meetings.</p>
+          <p>
+            Professional transportation for executives,
+            business visitors and corporate appointments.
+          </p>
         </article>
 
         <article class="service-card">
           <div class="service-number">03</div>
           <h3>Private Chauffeur</h3>
-          <p>Personalised journeys for individuals, families and guests who value a premium experience.</p>
+          <p>
+            Personalised journeys for individuals,
+            families and guests seeking premium travel.
+          </p>
         </article>
 
         <article class="service-card">
           <div class="service-number">04</div>
           <h3>Weddings & Events</h3>
-          <p>Luxury transport for weddings, celebrations, special occasions and memorable events.</p>
+          <p>
+            Luxury transportation for weddings,
+            celebrations and special occasions.
+          </p>
         </article>
 
         <article class="service-card">
           <div class="service-number">05</div>
           <h3>Hotel Transfers</h3>
-          <p>Comfortable private journeys between hotels, airports, venues and destinations.</p>
+          <p>
+            Private journeys between hotels,
+            airports, venues and destinations.
+          </p>
         </article>
 
         <article class="service-card">
           <div class="service-number">06</div>
           <h3>Hourly Chauffeur</h3>
-          <p>Flexible private transportation for appointments, shopping, business and special outings.</p>
+          <p>
+            Flexible private transportation for
+            appointments, shopping and business travel.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">07</div>
+          <h3>Long-Distance Journeys</h3>
+          <p>
+            Enquire about private journeys between
+            cities and destinations across Australia.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">08</div>
+          <h3>Luxury Experiences</h3>
+          <p>
+            Special private travel arrangements
+            for guests who appreciate comfort and distinction.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">09</div>
+          <h3>Personal Travel</h3>
+          <p>
+            Convenient private transportation for
+            appointments and special plans.
+          </p>
         </article>
 
       </div>
     </div>
   </section>
 
+  <!-- LUXURY EXPERIENCE -->
+
   <section class="experience" id="about">
     <div class="container">
       <div class="experience-content">
-        <div class="eyebrow">A Higher Standard of Travel</div>
+
+        <div class="eyebrow">A Higher Standard Of Travel</div>
+
         <h2>Where Luxury Meets Personal Service.</h2>
+
         <p>
           Your time matters. Your comfort matters.
-          Enjoy a considered travel experience built around your individual needs.
+          Discover a considered travel experience
+          built around your individual needs.
         </p>
+
         <a href="#contact" class="button">Experience Crownline</a>
+
       </div>
     </div>
   </section>
 
+  <!-- FLEET -->
+
   <section class="fleet" id="fleet">
     <div class="container">
+
       <div class="section-heading">
         <div class="eyebrow">The Fleet</div>
-        <h2>Travel in Distinction.</h2>
-        <p>A glimpse of the luxury vehicles we aim to feature.</p>
+        <h2>Travel In Distinction.</h2>
+        <p>
+          Explore the luxury vehicle categories
+          we aim to offer, subject to availability.
+        </p>
       </div>
 
       <div class="fleet-grid">
@@ -665,50 +891,67 @@
           <div class="fleet-info">
             <div class="eyebrow">Executive Luxury</div>
             <h3>Premium Executive Vehicles</h3>
-            <p>Elegant transportation for corporate journeys and private travel.</p>
+            <p>
+              Elegant transportation for corporate
+              journeys and private travel.
+            </p>
           </div>
         </article>
 
         <article class="fleet-card">
           <img
             src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85"
-            alt="Luxury premium SUV">
+            alt="Premium luxury SUV">
           <div class="fleet-info">
             <div class="eyebrow">Luxury SUV</div>
             <h3>Premium SUV Experiences</h3>
-            <p>Spacious and comfortable SUV transportation for private journeys and groups.</p>
+            <p>
+              Spacious SUV transportation for
+              private journeys and groups.
+            </p>
           </div>
         </article>
 
         <article class="fleet-card">
           <img
             src="https://images.unsplash.com/photo-1631295868223-63265b40d9e4?auto=format&fit=crop&w=1100&q=85"
-            alt="Luxury Rolls Royce style vehicle">
+            alt="Prestige luxury car">
           <div class="fleet-info">
             <div class="eyebrow">Prestige Collection</div>
             <h3>Prestige Vehicles</h3>
-            <p>Exceptional luxury vehicles for occasions that deserve something special.</p>
+            <p>
+              Luxury vehicle experiences for
+              occasions that deserve something special.
+            </p>
           </div>
         </article>
 
         <article class="fleet-card">
           <img
             src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1100&q=85"
-            alt="Luxury premium car">
+            alt="Premium luxury vehicle">
           <div class="fleet-info">
             <div class="eyebrow">Private Journeys</div>
             <h3>Luxury Travel Collection</h3>
-            <p>Discover a premium approach to personal transportation and travel.</p>
+            <p>
+              Discover a premium approach to
+              personal transportation and travel.
+            </p>
           </div>
         </article>
 
       </div>
 
       <p class="fleet-note">
-        Vehicle photographs are illustrative. Specific vehicles and availability must be confirmed when booking.
+        Vehicle photographs are illustrative.
+        Specific vehicles, features and availability
+        must be confirmed before booking.
       </p>
+
     </div>
   </section>
+
+  <!-- WHY CROWNLINE -->
 
   <section class="why-us">
     <div class="container">
@@ -717,25 +960,28 @@
         <div class="why-image">
           <img
             src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1100&q=85"
-            alt="Luxury private travel experience">
+            alt="Private luxury travel">
         </div>
 
         <div>
           <div class="eyebrow">Why Crownline</div>
+
           <h2>Every Detail Matters.</h2>
 
           <p>
-            A premium chauffeur experience is about more than the vehicle.
-            It's about the journey, the service and the attention given to every detail.
+            A premium chauffeur experience is about
+            more than the vehicle. It is about the
+            journey, the service and the attention
+            given to every detail.
           </p>
 
           <ul class="why-list">
             <li>Personalised private travel</li>
             <li>Premium vehicle options, subject to availability</li>
-            <li>Professional chauffeur service</li>
-            <li>Flexible journey arrangements</li>
-            <li>Service across Victoria, subject to availability</li>
-            <li>Booking arrangements tailored to your needs</li>
+            <li>Professional chauffeur arrangements</li>
+            <li>Flexible journey enquiries</li>
+            <li>Australia-wide travel enquiries</li>
+            <li>Service tailored to individual requirements</li>
           </ul>
         </div>
 
@@ -743,29 +989,204 @@
     </div>
   </section>
 
-  <section class="booking" id="contact">
+  <!-- AUSTRALIA-WIDE COVERAGE -->
+
+  <section class="coverage">
     <div class="container">
-      <div class="booking-content">
-        <div class="eyebrow">Your Journey Begins Here</div>
-        <h2>Let's Make Your Next Journey Exceptional.</h2>
 
+      <div class="eyebrow">Our Reach</div>
+
+      <h2>
+        One Country.
+        <span class="gold">Endless Destinations.</span>
+      </h2>
+
+      <p>
+        Based in Reservoir, Victoria, Crownline Elite
+        Chauffeurs welcomes enquiries for private
+        journeys across Australia. Contact us to
+        discuss your destination, travel requirements
+        and availability.
+      </p>
+
+      <div class="coverage-label">
+        Based In Victoria · Australia-Wide Enquiries
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT AND ENQUIRY FORM -->
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="eyebrow">Contact Crownline</div>
+        <h2>Your Journey Begins Here.</h2>
         <p>
-          Planning an airport transfer, corporate journey or private luxury experience?
-          Get in touch to discuss your requirements and request a personalised quote.
+          Tell us about your travel requirements
+          and request a personalised quotation.
         </p>
+      </div>
 
-        <a href="mailto:YOUR_BUSINESS_EMAIL_HERE?subject=Crownline%20VIP%20Chauffeur%20Enquiry" class="button">
-          Enquire About a Journey
-        </a>
+      <div class="contact-layout">
 
-        <div class="booking-note">
-          Booking contact details will be added once confirmed.
+        <div>
+          <div class="eyebrow">Business Information</div>
+          <h2>Let's Connect.</h2>
+
+          <p>
+            Our team welcomes enquiries about
+            private chauffeur services and
+            premium transportation.
+          </p>
+
+          <div class="contact-details">
+
+            <div class="contact-item">
+              <strong>Service Name</strong>
+              <p>Crownline Elite Chauffeurs</p>
+            </div>
+
+            <div class="contact-item">
+              <strong>Registered Company</strong>
+              <p>Elite Group Of Companies Australia PTY LTD</p>
+            </div>
+
+            <div class="contact-item">
+              <strong>Phone</strong>
+              <a href="tel:+61406487186">0406 487 186</a>
+            </div>
+
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:elitegroupofcompaniesaus@gmail.com">
+                elitegroupofcompaniesaus@gmail.com
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <strong>Headquarters</strong>
+              <p>313 Edwardes Street, Reservoir VIC 3073, Australia</p>
+              <a
+                href="https://www.google.com/maps/place/313+Edwardes+St,+Reservoir+VIC+3073/@-37.7141415,144.9815494,17z/data=!3m1!4b1!4m6!3m5!1s0x6ad645162e1d1ff7:0x7fd20a2a84e473a8!8m2!3d-37.7141458!4d144.9841243!16s%2Fg%2F11sz3shv66?entry=ttu"
+                target="_blank"
+                rel="noopener noreferrer">
+                View On Google Maps →
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <strong>Operating Hours</strong>
+              <p>24 Hours · 7 Days A Week</p>
+            </div>
+
+          </div>
         </div>
+
+        <div class="contact-form">
+
+          <h3>Request A Booking</h3>
+
+          <p class="form-intro">
+            Complete the enquiry form to prepare
+            an email for our business.
+          </p>
+
+          <form id="enquiryForm">
+
+            <div class="form-group">
+              <label for="customerName">Full Name *</label>
+              <input
+                type="text"
+                id="customerName"
+                name="customerName"
+                autocomplete="name"
+                placeholder="Enter your full name"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="customerEmail">Email Address *</label>
+              <input
+                type="email"
+                id="customerEmail"
+                name="customerEmail"
+                autocomplete="email"
+                placeholder="Enter your email address"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="customerPhone">Phone Number *</label>
+              <input
+                type="tel"
+                id="customerPhone"
+                name="customerPhone"
+                autocomplete="tel"
+                placeholder="Enter your phone number"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="enquiryType">Enquiry Type *</label>
+              <select id="enquiryType" name="enquiryType" required>
+                <option value="">Select a service</option>
+                <option>VIP Airport Transfer</option>
+                <option>Corporate Travel</option>
+                <option>Private Chauffeur</option>
+                <option>Wedding or Event</option>
+                <option>Hotel Transfer</option>
+                <option>Hourly Chauffeur</option>
+                <option>Long-Distance Journey</option>
+                <option>Luxury Vehicle Enquiry</option>
+                <option>Other Enquiry</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="customerMessage">Your Message *</label>
+              <textarea
+                id="customerMessage"
+                name="customerMessage"
+                placeholder="Tell us your pickup location, destination, preferred date and travel requirements..."
+                required></textarea>
+            </div>
+
+            <p class="form-disclaimer">
+              Your email application will open with
+              your enquiry prepared. You must press
+              Send to submit it.
+            </p>
+
+            <button type="submit" class="button">
+              Prepare My Enquiry →
+            </button>
+
+          </form>
+
+        </div>
+
       </div>
     </div>
   </section>
 
+  <!-- OPENING HOURS -->
+
+  <section class="hours">
+    <div class="container">
+      <div class="eyebrow">Availability</div>
+      <h2>Here When You Need Us.</h2>
+      <p>Enquiries and booking requests are welcome around the clock.</p>
+      <p class="hours-highlight">24 Hours · 7 Days A Week</p>
+      <p>All journeys are subject to confirmation and availability.</p>
+    </div>
+  </section>
+
 </main>
+
+<!-- FOOTER -->
 
 <footer>
   <div class="container">
@@ -775,10 +1196,12 @@
       <div>
         <div class="logo">
           CROWNLINE
-          <span>VIP CHAUFFEURS</span>
+          <span>ELITE CHAUFFEURS</span>
         </div>
+
         <p style="margin-top:22px; max-width:340px;">
-          Premium private chauffeur experiences across Victoria, Australia.
+          Premium private chauffeur experiences
+          based in Victoria, Australia.
           Luxury journeys. Exceptional service.
         </p>
       </div>
@@ -789,26 +1212,38 @@
         <a href="#services">Our Services</a>
         <a href="#fleet">Our Fleet</a>
         <a href="#about">Our Experience</a>
+        <a href="#contact">Contact Us</a>
       </div>
 
       <div>
-        <h3>Our Location</h3>
-        <p>Victoria, Australia</p>
-        <a href="#contact">Booking Enquiries</a>
+        <h3>Contact</h3>
+        <a href="tel:+61406487186">0406 487 186</a>
+        <a href="mailto:elitegroupofcompaniesaus@gmail.com">
+          Email Crownline
+        </a>
+        <a
+          href="https://www.google.com/maps/place/313+Edwardes+St,+Reservoir+VIC+3073/"
+          target="_blank"
+          rel="noopener noreferrer">
+          Reservoir, Victoria
+        </a>
       </div>
 
     </div>
 
     <div class="copyright">
-      © 2026 Crownline VIP Chauffeurs. All rights reserved.
+      © 2026 Crownline Elite Chauffeurs.
+      All Rights Reserved.
       <br>
-      Business name is provisional and subject to confirmation.
+      Operated by Elite Group Of Companies Australia PTY LTD.
     </div>
 
   </div>
 </footer>
 
 <script>
+  // MOBILE NAVIGATION
+
   const menuToggle = document.getElementById('menuToggle');
   const navLinks = document.getElementById('navLinks');
 
@@ -824,6 +1259,38 @@
       menuToggle.setAttribute('aria-expanded', 'false');
       menuToggle.textContent = '☰';
     });
+  });
+
+  // CUSTOMER ENQUIRY FORM
+
+  const enquiryForm = document.getElementById('enquiryForm');
+
+  enquiryForm.addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('customerName').value.trim();
+    const email = document.getElementById('customerEmail').value.trim();
+    const phone = document.getElementById('customerPhone').value.trim();
+    const enquiry = document.getElementById('enquiryType').value;
+    const message = document.getElementById('customerMessage').value.trim();
+
+    const subject = 'Crownline Elite Chauffeurs - New Customer Enquiry';
+
+    const body =
+      'NEW CUSTOMER ENQUIRY\n\n' +
+      'Customer Name: ' + name + '\n' +
+      'Customer Email: ' + email + '\n' +
+      'Customer Phone: ' + phone + '\n' +
+      'Enquiry Type: ' + enquiry + '\n\n' +
+      'Customer Message:\n' + message + '\n\n' +
+      'Sent through the Crownline Elite Chauffeurs website.';
+
+    const mailtoLink =
+      'mailto:elitegroupofcompaniesaus@gmail.com' +
+      '?subject=' + encodeURIComponent(subject) +
+      '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailtoLink;
   });
 </script>
 
