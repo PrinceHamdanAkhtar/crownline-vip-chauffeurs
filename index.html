@@ -1,0 +1,831 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Crownline VIP Chauffeurs | Luxury Chauffeur Services Victoria</title>
+
+  <meta name="description" content="Discover premium VIP chauffeur services across Victoria. Luxury airport transfers, executive travel and private chauffeur experiences.">
+  <meta name="keywords" content="VIP chauffeurs Victoria, luxury chauffeur Victoria, airport transfers, executive chauffeur, private chauffeur">
+  <meta name="theme-color" content="#090909">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --black: #090909;
+      --dark: #111111;
+      --gold: #c8a45d;
+      --light-gold: #e6cf9c;
+      --white: #ffffff;
+      --grey: #aaaaaa;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'Montserrat', sans-serif;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1180px, 90%);
+      margin: auto;
+    }
+
+    .gold {
+      color: var(--gold);
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 4px;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 500;
+      line-height: 1.12;
+    }
+
+    h2 {
+      font-size: clamp(38px, 5vw, 58px);
+      margin: 14px 0 20px;
+    }
+
+    p {
+      color: var(--grey);
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 27px;
+      background: var(--gold);
+      color: #090909;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      transition: .3s;
+      border: 1px solid var(--gold);
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    .button-outline {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255,255,255,.5);
+    }
+
+    .button-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* NAVIGATION */
+
+    header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+    }
+
+    nav {
+      min-height: 90px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 29px;
+      font-weight: 600;
+      letter-spacing: 3px;
+      color: var(--gold);
+    }
+
+    .logo span {
+      display: block;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9px;
+      letter-spacing: 5px;
+      text-align: center;
+      color: white;
+      margin-top: -5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 10px;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #eeeeee;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+
+    .hero {
+      min-height: 780px;
+      height: 100vh;
+      max-height: 950px;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background:
+        linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.38)),
+        linear-gradient(0deg, rgba(0,0,0,.6), transparent),
+        url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=85')
+        center 58% / cover no-repeat;
+    }
+
+    .hero-content {
+      padding-top: 80px;
+      max-width: 760px;
+    }
+
+    .hero h1 {
+      font-size: clamp(54px, 8vw, 96px);
+      margin: 23px 0;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 560px;
+      font-size: 15px;
+      margin-bottom: 34px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .hero-bottom {
+      position: absolute;
+      bottom: 30px;
+      right: 5%;
+      color: var(--light-gold);
+      font-size: 10px;
+      letter-spacing: 3px;
+    }
+
+    /* INTRODUCTION */
+
+    .intro {
+      padding: 115px 0;
+      text-align: center;
+      background: var(--dark);
+    }
+
+    .intro p {
+      max-width: 760px;
+      margin: auto;
+      font-size: 14px;
+    }
+
+    /* SERVICES */
+
+    .services {
+      padding: 110px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      padding: 38px 30px;
+      background: #121212;
+      border: 1px solid rgba(200,164,93,.2);
+      transition: .3s;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      border-color: var(--gold);
+    }
+
+    .service-number {
+      font-family: 'Cormorant Garamond', serif;
+      color: var(--gold);
+      font-size: 35px;
+    }
+
+    .service-card h3 {
+      font-size: 27px;
+      margin: 17px 0 12px;
+    }
+
+    .service-card p {
+      font-size: 13px;
+    }
+
+    /* EXPERIENCE BANNER */
+
+    .experience {
+      min-height: 490px;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.82)),
+        url('https://images.unsplash.com/photo-1441148345475-03a2e82f9719?auto=format&fit=crop&w=2000&q=85')
+        center / cover no-repeat;
+      text-align: center;
+    }
+
+    .experience-content {
+      max-width: 760px;
+      margin: auto;
+      padding: 80px 0;
+    }
+
+    .experience h2 {
+      font-size: clamp(42px, 6vw, 70px);
+    }
+
+    .experience p {
+      margin: 20px auto 30px;
+      max-width: 600px;
+    }
+
+    /* FLEET */
+
+    .fleet {
+      padding: 110px 0;
+      background: var(--dark);
+    }
+
+    .fleet-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .fleet-card {
+      background: #090909;
+      border: 1px solid rgba(200,164,93,.2);
+      overflow: hidden;
+    }
+
+    .fleet-card img {
+      width: 100%;
+      height: 310px;
+      object-fit: cover;
+      display: block;
+      transition: .5s;
+    }
+
+    .fleet-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .fleet-info {
+      padding: 27px;
+    }
+
+    .fleet-info h3 {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .fleet-info p {
+      font-size: 13px;
+    }
+
+    .fleet-note {
+      font-size: 11px;
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    /* WHY US */
+
+    .why-us {
+      padding: 110px 0;
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 70px;
+      align-items: center;
+    }
+
+    .why-image img {
+      width: 100%;
+      height: 470px;
+      object-fit: cover;
+    }
+
+    .why-list {
+      list-style: none;
+      margin-top: 25px;
+    }
+
+    .why-list li {
+      padding: 13px 0;
+      border-bottom: 1px solid #292929;
+      color: #dddddd;
+      font-size: 13px;
+    }
+
+    .why-list li::before {
+      content: "✦";
+      color: var(--gold);
+      margin-right: 13px;
+    }
+
+    /* BOOKING */
+
+    .booking {
+      padding: 110px 0;
+      background: #111111;
+      text-align: center;
+    }
+
+    .booking-content {
+      max-width: 760px;
+      margin: auto;
+    }
+
+    .booking p {
+      margin: 20px auto 30px;
+    }
+
+    .booking-note {
+      font-size: 11px;
+      color: var(--gold);
+      margin-top: 20px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 55px 0 25px;
+      background: #070707;
+      border-top: 1px solid rgba(200,164,93,.25);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 50px;
+      padding-bottom: 40px;
+    }
+
+    .footer-grid h3 {
+      font-size: 25px;
+      margin-bottom: 18px;
+      color: var(--gold);
+    }
+
+    .footer-grid p,
+    .footer-grid a {
+      font-size: 12px;
+      color: var(--grey);
+      display: block;
+      margin-bottom: 9px;
+    }
+
+    .footer-grid a:hover {
+      color: var(--gold);
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 23px;
+      border-top: 1px solid #252525;
+      font-size: 10px;
+      color: #777;
+    }
+
+    @media(max-width: 850px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 90px;
+        left: 0;
+        width: 100%;
+        background: #090909;
+        padding: 25px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .why-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+    }
+
+    @media(max-width: 600px) {
+      .hero {
+        min-height: 720px;
+      }
+
+      .service-grid,
+      .fleet-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 57px;
+      }
+
+      .hero-bottom {
+        font-size: 8px;
+      }
+
+      .fleet-card img {
+        height: 240px;
+      }
+
+      .why-image img {
+        height: 300px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#home" class="logo">
+      CROWNLINE
+      <span>VIP CHAUFFEURS</span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#fleet">Our Fleet</a></li>
+      <li><a href="#about">Our Experience</a></li>
+      <li><a href="#contact" class="gold">Enquire Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">Luxury Chauffeur Experiences · Victoria</div>
+
+        <h1>
+          Arrive in<br>
+          <span>Exceptional</span><br>
+          Style.
+        </h1>
+
+        <p>
+          Experience refined private transportation with Crownline VIP Chauffeurs.
+          Discover luxury journeys, personalised service and premium travel across Victoria.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="button">Request a Booking</a>
+          <a href="#services" class="button button-outline">Explore Services</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bottom">CROWNLINE VIP CHAUFFEURS · VICTORIA</div>
+  </section>
+
+  <section class="intro">
+    <div class="container">
+      <div class="eyebrow">The Crownline Difference</div>
+      <h2>More Than Just a Journey.</h2>
+      <p>
+        Every journey deserves attention to detail. Crownline VIP Chauffeurs
+        aims to deliver a premium private travel experience, combining
+        comfort, professionalism and personalised service.
+        From airport journeys to important occasions, travel with confidence and style.
+      </p>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">Our Services</div>
+        <h2>Travel Without Compromise.</h2>
+        <p>Premium private transportation for life's important journeys.</p>
+      </div>
+
+      <div class="service-grid">
+
+        <article class="service-card">
+          <div class="service-number">01</div>
+          <h3>VIP Airport Transfers</h3>
+          <p>Private airport transportation designed around your travel schedule, comfort and convenience.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">02</div>
+          <h3>Corporate Travel</h3>
+          <p>Professional private transport for executives, business visitors and important meetings.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">03</div>
+          <h3>Private Chauffeur</h3>
+          <p>Personalised journeys for individuals, families and guests who value a premium experience.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">04</div>
+          <h3>Weddings & Events</h3>
+          <p>Luxury transport for weddings, celebrations, special occasions and memorable events.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">05</div>
+          <h3>Hotel Transfers</h3>
+          <p>Comfortable private journeys between hotels, airports, venues and destinations.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-number">06</div>
+          <h3>Hourly Chauffeur</h3>
+          <p>Flexible private transportation for appointments, shopping, business and special outings.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="about">
+    <div class="container">
+      <div class="experience-content">
+        <div class="eyebrow">A Higher Standard of Travel</div>
+        <h2>Where Luxury Meets Personal Service.</h2>
+        <p>
+          Your time matters. Your comfort matters.
+          Enjoy a considered travel experience built around your individual needs.
+        </p>
+        <a href="#contact" class="button">Experience Crownline</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="fleet" id="fleet">
+    <div class="container">
+      <div class="section-heading">
+        <div class="eyebrow">The Fleet</div>
+        <h2>Travel in Distinction.</h2>
+        <p>A glimpse of the luxury vehicles we aim to feature.</p>
+      </div>
+
+      <div class="fleet-grid">
+
+        <article class="fleet-card">
+          <img
+            src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1100&q=85"
+            alt="Luxury executive vehicle">
+          <div class="fleet-info">
+            <div class="eyebrow">Executive Luxury</div>
+            <h3>Premium Executive Vehicles</h3>
+            <p>Elegant transportation for corporate journeys and private travel.</p>
+          </div>
+        </article>
+
+        <article class="fleet-card">
+          <img
+            src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1100&q=85"
+            alt="Luxury premium SUV">
+          <div class="fleet-info">
+            <div class="eyebrow">Luxury SUV</div>
+            <h3>Premium SUV Experiences</h3>
+            <p>Spacious and comfortable SUV transportation for private journeys and groups.</p>
+          </div>
+        </article>
+
+        <article class="fleet-card">
+          <img
+            src="https://images.unsplash.com/photo-1631295868223-63265b40d9e4?auto=format&fit=crop&w=1100&q=85"
+            alt="Luxury Rolls Royce style vehicle">
+          <div class="fleet-info">
+            <div class="eyebrow">Prestige Collection</div>
+            <h3>Prestige Vehicles</h3>
+            <p>Exceptional luxury vehicles for occasions that deserve something special.</p>
+          </div>
+        </article>
+
+        <article class="fleet-card">
+          <img
+            src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1100&q=85"
+            alt="Luxury premium car">
+          <div class="fleet-info">
+            <div class="eyebrow">Private Journeys</div>
+            <h3>Luxury Travel Collection</h3>
+            <p>Discover a premium approach to personal transportation and travel.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="fleet-note">
+        Vehicle photographs are illustrative. Specific vehicles and availability must be confirmed when booking.
+      </p>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <div class="container">
+      <div class="why-grid">
+
+        <div class="why-image">
+          <img
+            src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1100&q=85"
+            alt="Luxury private travel experience">
+        </div>
+
+        <div>
+          <div class="eyebrow">Why Crownline</div>
+          <h2>Every Detail Matters.</h2>
+
+          <p>
+            A premium chauffeur experience is about more than the vehicle.
+            It's about the journey, the service and the attention given to every detail.
+          </p>
+
+          <ul class="why-list">
+            <li>Personalised private travel</li>
+            <li>Premium vehicle options, subject to availability</li>
+            <li>Professional chauffeur service</li>
+            <li>Flexible journey arrangements</li>
+            <li>Service across Victoria, subject to availability</li>
+            <li>Booking arrangements tailored to your needs</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="booking" id="contact">
+    <div class="container">
+      <div class="booking-content">
+        <div class="eyebrow">Your Journey Begins Here</div>
+        <h2>Let's Make Your Next Journey Exceptional.</h2>
+
+        <p>
+          Planning an airport transfer, corporate journey or private luxury experience?
+          Get in touch to discuss your requirements and request a personalised quote.
+        </p>
+
+        <a href="mailto:YOUR_BUSINESS_EMAIL_HERE?subject=Crownline%20VIP%20Chauffeur%20Enquiry" class="button">
+          Enquire About a Journey
+        </a>
+
+        <div class="booking-note">
+          Booking contact details will be added once confirmed.
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="logo">
+          CROWNLINE
+          <span>VIP CHAUFFEURS</span>
+        </div>
+        <p style="margin-top:22px; max-width:340px;">
+          Premium private chauffeur experiences across Victoria, Australia.
+          Luxury journeys. Exceptional service.
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#fleet">Our Fleet</a>
+        <a href="#about">Our Experience</a>
+      </div>
+
+      <div>
+        <h3>Our Location</h3>
+        <p>Victoria, Australia</p>
+        <a href="#contact">Booking Enquiries</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © 2026 Crownline VIP Chauffeurs. All rights reserved.
+      <br>
+      Business name is provisional and subject to confirmation.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navLinks = document.getElementById('navLinks');
+
+  menuToggle.addEventListener('click', () => {
+    const isOpen = navLinks.classList.toggle('active');
+    menuToggle.setAttribute('aria-expanded', isOpen);
+    menuToggle.textContent = isOpen ? '✕' : '☰';
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    });
+  });
+</script>
+
+</body>
+</html>
